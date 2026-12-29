@@ -1,0 +1,46 @@
+{
+  "name": "tickdesk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Private English-language quantitative strategy tester powered by real Dukascopy tick data, Next.js App Router, Apache ECharts, Gemini structured output, Supabase, and Vercel Workflows.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint src tests",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "smoke": "tsx scripts/smoke-test.ts"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "3.1198.0",
+    "@google/genai": "3.12.0",
+    "@supabase/ssr": "0.12.7",
+    "@supabase/supabase-js": "2.121.0",
+    "decimal.js": "10.6.0",
+    "echarts": "6.1.0",
+    "exceljs": "4.4.0",
+    "lucide-react": "1.96.0",
+    "lzma": "2.3.2",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "workflow": "5.13.2",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.5.3",
+    "tailwindcss": "4.3.5",
+    "tsx": "4.23.16",
+    "typescript": "6.0.3",
+    "vitest": "5.1.2"
+  }
+}

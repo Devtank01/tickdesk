@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+:root {
+  --td-bg: #0b1218;
+  --td-surface: #0f1821;
+  --td-surface-elevated: #141f2a;
+  --td-surface-input: #0c141b;
+  --td-border: #1e2d3b;
+  --td-border-strong: #2a3d4f;
+  --td-text: #eef3f7;
+  --td-text-muted: #8aa0b2;
+  --td-text-dim: #5e7487;
+  --td-cyan: #52dcf0;
+  --td-cyan-dim: #10323c;
+  --td-cyan-ink: #06151c;
+  --td-mint: #32d6a4;
+  --td-mint-dim: #0f3028;
+  --td-coral: #f0656d;
+  --td-coral-dim: #361a20;
+  --td-amber: #eec268;
+  --td-amber-dim: #2b2314;
+  --td-amber-border: #634d23;
+  --td-balance: #9c8cf0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--td-bg);
+  color: var(--td-text);
+  font-family: var(--font-inter), "Inter", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.font-mono-price {
+  font-family: var(--font-dm-mono), "DM Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Crisp dark scrollbars matching graphite workspace */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--td-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: #243647;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334a60;
+}
+
+:focus-visible {
+  outline: 2px solid var(--td-cyan);
+  outline-offset: 2px;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(0.75) sepia(0.2) saturate(2) hue-rotate(155deg);
+  cursor: pointer;
+}

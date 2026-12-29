@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js
+.next/
+out/
+next-env.d.ts
+
+# Local dev data & temp artifacts (never commit real user data)
+.tickdesk-local/
+reports/
+cache/
+tmp/
+
+# Env secrets
+.env
+.env*.local
+!.env.example
+
+# Testing
+playwright-report/
+test-results/
+coverage/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
+*.tsbuildinfo
+
+# Vercel
+.vercel/
+/.swc
